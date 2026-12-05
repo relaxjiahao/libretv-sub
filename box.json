@@ -1,0 +1,17 @@
+{
+  "name": "Matrix 可用快源",
+  "version": 2,
+  "sites": [
+    {"key":"hongniu","name":"红牛资源","type":1,"api":"https://www.hongniuzy2.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"feifan","name":"非凡资源","type":1,"api":"https://api.ffzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"youzhi","name":"优质资源","type":1,"api":"https://api.yyzy-tv.vip/inc/apijson.php","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"jinying","name":"金鹰资源","type":1,"api":"http://jyzyapi.com/provide/vod/from/jinyingm3u8","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"uku","name":"U酷影视","type":1,"api":"https://api.ukuapi88.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"maoyan","name":"猫眼资源","type":1,"api":"https://api.maoyanapi.top/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"360zy","name":"360资源","type":1,"api":"https://360zyzz.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1}
+  ],
+  "lives": [
+    {"name":"国内电视","type":0,"url":"https://iptv-org.github.io/iptv/countries/cn.m3u"},
+    {"name":"港澳台及海外","type":0,"url":"https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u"}
+  ]
+}
